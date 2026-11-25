@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": "Dummy storyboard",
+    "language": "en",
+    "audience": "The person running the schema test",
+    "intent": "Prove that a two-shot storyboard passes the schema",
+    "style_block": "warm afternoon light, soft grain, simple painted look",
+    "target_duration_s": 12,
+    "aspect_ratios": ["9:16", "16:9"]
+  },
+  "characters": [
+    {
+      "id": "person",
+      "description": "A person in a plain coat, seen from the side, face calm",
+      "reference_image": ""
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_1",
+      "reason": "Show where the story starts",
+      "shot_size": "wide",
+      "duration_s": 6,
+      "image_prompt": "A quiet street in warm afternoon light, one person in a plain coat",
+      "motion_prompt": "The camera holds still",
+      "seed": 1,
+      "character_ids": ["person"],
+      "narration": {
+        "text": "This is the first line of the dummy story.",
+        "subtitle_en": "This is the first line of the dummy story."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "shot_2",
+      "reason": "Show the person who carries the story",
+      "shot_size": "medium",
+      "duration_s": 6,
+      "image_prompt": "The same person in a plain coat, medium shot, warm afternoon light",
+      "motion_prompt": "The person turns their head slowly",
+      "seed": 2,
+      "character_ids": ["person"],
+      "narration": {
+        "text": "This is the second line of the dummy story.",
+        "subtitle_en": "This is the second line of the dummy story."
+      },
+      "fallback": "ken_burns"
+    }
+  ],
+  "music_cues": [
+    {
+      "id": "cue_1",
+      "from_shot": "shot_1",
+      "to_shot": "shot_2",
+      "caption": "quiet strings, slow, no vocals",
+      "bpm": 72,
+      "key": "D minor",
+      "instrumental": true,
+      "seed": 1
+    }
+  ],
+  "end_card": {
+    "text": "Made with AI",
+    "duration_s": 3
+  }
+}
