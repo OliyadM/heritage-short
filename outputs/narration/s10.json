@@ -1,0 +1,9 @@
+{
+  "shot_id": "s10",
+  "duration_s": 7.83,
+  "input_hash": "31df78242ad563966c9584091fea39b34beadfe5b6f3debe6d169bf892ffba4d",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "style": "calm",
+  "target_s": 8.63
+}

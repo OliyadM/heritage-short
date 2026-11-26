@@ -1,0 +1,9 @@
+{
+  "shot_id": "s03",
+  "duration_s": 4.61,
+  "input_hash": "aefd488969af00625bd103657205f881ee3560cd404abef6bfecef5d64b1760d",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Kore",
+  "style": "calm",
+  "target_s": 6
+}
