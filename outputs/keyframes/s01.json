@@ -1,0 +1,16 @@
+{
+  "shot_id": "s01",
+  "input_hash": "0014e914cd02684bad1b18fcebb0db55a090fcd8adb8eca7f662e01cdebfb1b9",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4101,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nWide low-angle shot centered on an empty living room in warm golden morning window light: a low wooden table with a tray, two small patterned white cups, the exact black clay jebena from image 0 sitting upright on the low wooden tray, thin incense smoke rising from a small clay burner, and fresh green grass scattered on woven mats. No people.",
+  "reference": "assets/jebena_ref.jpg"
+}

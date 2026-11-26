@@ -11,6 +11,7 @@ validate:
 	$(VENV_PYTHON) -m pipeline.common
 	$(VENV_PYTHON) tests/test_storyboard.py
 	$(VENV_PYTHON) tests/test_narration.py
+	$(VENV_PYTHON) tests/test_keyframes.py
 
 smoke:
 	$(VENV_PYTHON) -m pipeline.smoke_test
@@ -21,9 +22,19 @@ narration:
 assemble:
 	$(VENV_PYTHON) -m pipeline.assemble
 
-radio: narration assemble
+radio:
+	$(VENV_PYTHON) -m pipeline.assemble radio
 
-script keyframes shots music:
-	$(PYTHON) -c "import sys; print('not built yet'); sys.exit(1)"
+keyframes:
+	$(VENV_PYTHON) -m pipeline.keyframes
 
-film: validate narration keyframes shots music assemble
+script:
+	$(VENV_PYTHON) -m pipeline.script
+
+shots:
+	$(VENV_PYTHON) -m pipeline.shots
+
+music:
+	$(VENV_PYTHON) -m pipeline.music
+
+film: validate script narration keyframes shots music assemble

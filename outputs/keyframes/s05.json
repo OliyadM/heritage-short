@@ -1,0 +1,16 @@
+{
+  "shot_id": "s05",
+  "input_hash": "fe7f114252aacf798eafc624396407331278b3c380151c68839e3863936900ce",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4105,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nEthiopian male with short curly black hair, defined jaw, straight nose, warm brown skin.\n\nMedium shot in cool evening light: a twenty-five-year-old Ethiopian man in a grey button-down shirt with a work lanyard sits at a small desk in the foreground, face lit by an open laptop screen, while softly out of focus in the warm background sits the low coffee table and the exact black clay jebena from image 0.",
+  "reference": "assets/jebena_ref.jpg"
+}

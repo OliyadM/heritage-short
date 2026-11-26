@@ -1,0 +1,16 @@
+{
+  "shot_id": "s07",
+  "input_hash": "125f1614b56625996bbc183ec32057cdf1b70671e5c33a9ee5b644863c72749a",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4107,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nOnly her hands are shown: an older Ethiopian woman's weathered brown hands with thin silver rings on several fingers and a white cotton sleeve. Her face is never shown.\n\nClose-up centered on the older Ethiopian woman's weathered hands with silver rings resting patiently on the tall thin neck of the exact black clay jebena from image 0 beside an empty patterned cup on the wooden tray, cool blue twilight window light.",
+  "reference": "assets/jebena_ref.jpg"
+}

@@ -1,0 +1,16 @@
+{
+  "shot_id": "s10",
+  "input_hash": "9a3668e370875579aeccb50bd33490e48b71e88665f240ca15153ca0d3d5fdb4",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4110,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nEthiopian male with short curly black hair, defined jaw, straight nose, warm brown skin.\n\nEthiopian young man of seventeen, tall, with a faint moustache, short curly black hair, and a mustard-yellow shirt. He is not a child and he is not holding a cup.\n\nMedium shot centered in warm golden light: a forty-two-year-old Ethiopian man with grey at his temples, in a white embroidered shirt, kneels beside the low wooden table and pours steaming coffee from the side spout of the tall-necked black clay jebena from image 1 into his own cup only. Across from him sits his seventeen-year-old son, a tall young man with a faint moustache and a mustard-yellow shirt, hands empty on his knees, no cup in front of him, not a child, not drinking. Steam rises from the father's cup.",
+  "reference": "assets/jebena_ref.jpg"
+}

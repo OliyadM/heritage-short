@@ -33,17 +33,17 @@ Act 1 Abol (s01-s03, 18 s): safety. Warm morning light. The mother pours, the bo
 
 Act 2 Tona (s04-s07, 27 s on the clock): the distance grows. At 18 he is at the table with books. At 25 he is at a laptop desk. At 32 he walks past the doorway. Her hands keep waiting.
 
-Act 3 Baraka (s08-s10, 22 s): warm light returns. Her hands tremble, he takes the jebena, he pours for his own daughter.
+Act 3 Baraka (s08-s10, 22 s): warm light returns. Her hands tremble, he takes the jebena, he pours for his own son.
 
 Narration v1 was 84 words and was spoken. v2 was 192 words and was not spoken, because it would pass 90 seconds. v3 is 127 words, one continuous voice, text and subtitle the same on every shot, now spoken. The file is outputs/final/radio_9x16.mp4, 71.96 s. Voice: Gemini TTS, Kore, calm, never a clone.
 
 Music: 3 instrumental cues, D minor, 64-68 bpm. m01 warm theme (s01-s03), m02 fragmented and cooler (s04-s07), m03 theme returns warmer (s08-s10). Quiet under the voice, ducked.
 
-Echo: the child's mustard shirt returns as the daughter's mustard dress.
+Echo: the boy's mustard shirt returns on his son.
 
 ## 3. Characters (all fictional and AI-generated)
 
-boy (fourteen, mustard shirt, dark green trousers), man (face only in the character description; clothes and ages live in each image prompt: 18 white school shirt, 25 grey shirt with laptop and badge, 32 olive jacket and phone, 42 white embroidered-collar shirt with a little grey at the temples), mother_hands (hands only, silver rings, white cotton sleeve, face never shown), daughter (twelve, mustard dress).
+boy (fourteen, mustard shirt, dark green trousers), man (face only in the character description; clothes and ages live in each image prompt: 18 white school shirt, 25 grey shirt with laptop and badge, 32 olive jacket and phone, 42 white embroidered-collar shirt with a little grey at the temples), mother_hands (hands only, silver rings, white cotton sleeve, face never shown), son (seventeen, mustard shirt, not served coffee). The daughter was removed. The author did not want her in the last shot, and the son is not given a cup.
 
 The man's face appears in only a few shots. Keep it that way. Consistency of his face across ages is the biggest risk.
 
@@ -57,7 +57,7 @@ Concept exploration was done by hand in the Gemini app (a Nano Banana image of t
 
 make film starts at validate. script.py is an optional helper under make draft, not part of make film.
 
-Stills use FLUX.2 [klein] 4B, Apache 2.0, in a Kaggle notebook. The PC does not call Cloudflare. The first Kaggle run is one 512 picture. The full set runs only after that picture appears. keyframes.py reads outputs/keyframes/. A missing still is a logged error. There is no invented picture. Hugging Face hosted inference is not used.
+Stills use FLUX.2 [klein] 4B, Apache 2.0, in notebooks/flux_keyframes.ipynb on a Kaggle T4. The picture is 512, float16, 4 steps. The PC does not call Cloudflare. The first Kaggle run is one picture, s01. The full set runs only after that picture appears. keyframes.py reads outputs/keyframes/. A missing still is a logged error. There is no invented picture. Hugging Face hosted inference is not used.
 
 Every image_prompt must stand alone. Image models do not remember the previous shot. The keyframes stage prepends style_block and the descriptions of the shot's character_ids. No prompt may say "same as the previous shot". (s04-s06 were fixed for this.)
 
@@ -93,7 +93,7 @@ v3 narration is spoken. The radio cut is 71.96 s, inside 90 s. s05, s08, and s10
 
 Wan on a free Kaggle T4 is slow. Plan for Ken Burns on most shots. The Wan cut-off is 19:00, because no Kaggle session had been started at 15:30.
 
-The stills model needs about 13 GB. One Kaggle T4 has 16 GB, and the two T4 cards are separate. The prompt already describes the jebena as a black clay pot, because the model may not know the word.
+The stills model needs about 13 GB. One Kaggle T4 has 16 GB, and the two T4 cards are separate. The picture lines now spell the jebena shape: tall thin neck, round belly, side spout, small lid, no teapot handle. The model did not know the word on its own. s01 was drawn once before that wording and is not the kept picture.
 
 Cloudflare Workers AI on this account is closed. Do not make another token for it.
 

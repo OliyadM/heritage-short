@@ -1,0 +1,16 @@
+{
+  "shot_id": "s02",
+  "input_hash": "0d93361300e0f87c55ca7b5014cb6509e4d0820e12846f088ee6f714a5f1b5cd",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4102,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nEthiopian boy of fourteen with short curly black hair, warm brown skin, wearing a mustard-yellow cotton shirt and dark green trousers.\n\nOnly her hands are shown: an older Ethiopian woman's weathered brown hands with thin silver rings on several fingers and a white cotton sleeve. Her face is never shown.\n\nClose-up centered on an older Ethiopian woman's hands with silver rings and a white cotton sleeve pouring steaming dark coffee from the side spout of the exact black clay jebena from image 0 into a small patterned cup, while a fourteen-year-old Ethiopian boy's hands rest beside the cup in warm morning window light.",
+  "reference": "assets/jebena_ref.jpg"
+}

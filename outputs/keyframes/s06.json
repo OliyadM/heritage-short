@@ -1,0 +1,16 @@
+{
+  "shot_id": "s06",
+  "input_hash": "63cb28fedabe3a77faa18f8e48ac3c9427791e385edf31a68c9fddc45470c564",
+  "model": "@cf/black-forest-labs/flux-2-klein-4b",
+  "provider": "cloudflare",
+  "seed": 4106,
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "dtype": "float16"
+  },
+  "prompt": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.\n\nEthiopian male with short curly black hair, defined jaw, straight nose, warm brown skin.\n\nMedium shot framed through an interior wooden doorway at cool blue twilight: a thirty-two-year-old Ethiopian man in a dark olive jacket walks past in the foreground looking down at a glowing smartphone, while behind him through the open doorway wisps of incense smoke drift over a cold untouched cup on the low table.",
+  "reference": null
+}

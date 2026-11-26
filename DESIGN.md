@@ -30,7 +30,7 @@ The brother, sister, and friend have not answered yet. The author heard v1.
 
 v1 was 84 words and sounded like captions. v2 became one continuous voice of 192 words and would have run past 90 seconds at the measured pace. v3 is 127 words and is now the radio file, 71.96 s.
 
-A three-year-old being served the cup does not hold, and neither does a four-year-old daughter. The boy in s02 and s03 is fourteen. The daughter in s10 is twelve. The man is 18, 25, 32, and then 42. The only spoken change is s02: "At fourteen" instead of "When I was small." Picture prompts for those shots were updated so the image model does not still draw a toddler. The lines were then accepted and spoken. The radio file is that voice.
+A three-year-old being served the cup does not hold, and neither does a four-year-old daughter. The boy in s02 and s03 is fourteen. s10 is his son, seventeen, in a mustard shirt. He is not served coffee. The father pours his own cup and says "Come. Sit with me." The man is 18, 25, 32, and then 42. The only spoken change is s02: "At fourteen" instead of "When I was small." Picture prompts for those shots were updated so the image model does not still draw a toddler. The lines were then accepted and spoken. The radio file is that voice.
 
 ## Test 2: near-final cut
 
@@ -41,3 +41,5 @@ A three-year-old being served the cup does not hold, and neither does a four-yea
 | Friend | | |
 
 What changed in the film because of this test:
+
+The near-final films are outputs/final/film_9x16.mp4 and outputs/final/film_16x9.mp4. No listener has answered. Nothing in the film was changed because of a listener.

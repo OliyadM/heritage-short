@@ -1,9 +1,9 @@
 {
   "shot_id": "s10",
-  "duration_s": 7.83,
-  "input_hash": "31df78242ad563966c9584091fea39b34beadfe5b6f3debe6d169bf892ffba4d",
+  "duration_s": 6.45,
+  "input_hash": "a21916bbffbbcbcf059a2b78339e9b1d438a3e94c9b7527d9ab8ac199485f2c3",
   "model": "gemini-3.8-flash-tts",
   "voice": "Kore",
   "style": "calm",
-  "target_s": 8.63
+  "target_s": 7.25
 }

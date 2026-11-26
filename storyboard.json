@@ -4,7 +4,7 @@
     "language": "English",
     "audience": "Friends and family who work long hours, watching on their phones in vertical video.",
     "intent": "A quiet ache of recognition in the middle, then warmth, and the urge to sit down with someone you love today\u2014because 'later' is never the place you left.",
-    "style_block": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay Ethiopian coffee pot (jebena) with a long neck and round base, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.",
+    "style_block": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay jebena with a tall thin neck, a round belly, a narrow spout from the side, and a small clay lid, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.",
     "target_duration_s": 70,
     "aspect_ratios": [
       "9:16",
@@ -28,8 +28,8 @@
       "reference_image": ""
     },
     {
-      "id": "daughter",
-      "description": "Ethiopian girl of twelve with soft curly black hair and a mustard-yellow dress.",
+      "id": "son",
+      "description": "Ethiopian young man of seventeen, tall, with a faint moustache, short curly black hair, and a mustard-yellow shirt. He is not a child and he is not holding a cup.",
       "reference_image": ""
     }
   ],
@@ -39,7 +39,7 @@
       "reason": "Establishes the room, the props, and the sensory ritual before any person enters, anchoring the home the story keeps returning to.",
       "shot_size": "wide",
       "duration_s": 5,
-      "image_prompt": "Wide low-angle shot centered on an empty living room in warm golden morning window light: a low wooden table with a tray, two small patterned white cups, a black clay Ethiopian coffee pot (jebena), thin incense smoke rising from a small clay burner, and fresh green grass scattered on woven mats. No people.",
+      "image_prompt": "Wide low-angle shot centered on an empty living room in warm golden morning window light: a low wooden table with a tray, two small patterned white cups, a black clay jebena with a tall thin neck, a round belly, a narrow side spout, and a small clay lid sitting upright on the low wooden tray, thin incense smoke rising from a small clay burner, and fresh green grass scattered on woven mats. No people.",
       "motion_prompt": "Slow gentle push-in, thin incense smoke drifts upward in the morning sunbeams.",
       "seed": 4101,
       "character_ids": [],
@@ -54,7 +54,7 @@
       "reason": "Introduces Abol (the first cup) and the core visual motif: her hands pouring while he, at fourteen, sits with the cup.",
       "shot_size": "close-up",
       "duration_s": 7,
-      "image_prompt": "Close-up centered on an older Ethiopian woman's hands with silver rings and a white cotton sleeve pouring steaming dark coffee from a black clay jebena into a small patterned cup, while a fourteen-year-old Ethiopian boy's hands rest beside the cup in warm morning window light.",
+      "image_prompt": "Close-up centered on an older Ethiopian woman's hands with silver rings and a white cotton sleeve pouring steaming dark coffee from the side spout of a black clay jebena with a tall thin neck, a round belly, and a narrow side spout into a small patterned cup, while a fourteen-year-old Ethiopian boy's hands rest beside the cup in warm morning window light.",
       "motion_prompt": "Steady camera, dark coffee streams smoothly into the cup, white steam curls upward.",
       "seed": 4102,
       "character_ids": [
@@ -106,7 +106,7 @@
       "reason": "Shows adulthood pulling him further from the mat: the screen replaces the table, and the coffee ritual blurs into the background.",
       "shot_size": "medium",
       "duration_s": 6,
-      "image_prompt": "Medium shot in cool evening light: a twenty-five-year-old Ethiopian man in a grey button-down shirt with a work lanyard sits at a small desk in the foreground, face lit by an open laptop screen, while softly out of focus in the warm background sits the low coffee table and jebena.",
+      "image_prompt": "Medium shot in cool evening light: a twenty-five-year-old Ethiopian man in a grey button-down shirt with a work lanyard sits at a small desk in the foreground, face lit by an open laptop screen, while softly out of focus in the warm background sits the low coffee table and a black clay jebena with a tall thin neck, a round belly, and a narrow side spout.",
       "motion_prompt": "Static camera, subtle cool light from the laptop screen flickers on his face while soft smoke drifts in the background.",
       "seed": 4105,
       "character_ids": [
@@ -140,7 +140,7 @@
       "reason": "The emotional low point of Act 2: her quiet patience contrasted against his repeated 'later', showing the ritual still waiting.",
       "shot_size": "close-up",
       "duration_s": 7,
-      "image_prompt": "Close-up centered on the older Ethiopian woman's weathered hands with silver rings resting patiently on the neck of the black clay jebena beside an empty patterned cup on the wooden tray, cool blue twilight window light.",
+      "image_prompt": "Close-up centered on the older Ethiopian woman's weathered hands with silver rings resting patiently on the tall thin neck of a black clay jebena with a tall thin neck, a round belly, and a narrow side spout beside an empty patterned cup on the wooden tray, cool blue twilight window light.",
       "motion_prompt": "Locked-off camera, her hands hold still with a barely perceptible tremor, thin wisp of smoke drifts past.",
       "seed": 4107,
       "character_ids": [
@@ -157,7 +157,7 @@
       "reason": "The inciting wake-up call: Baraka arrives with the realization that time has caught up to her hands, shifting light back to warm gold.",
       "shot_size": "close-up",
       "duration_s": 7,
-      "image_prompt": "Close-up in warm golden late-afternoon light: the older Ethiopian woman's weathered hands tremble as the black clay jebena tips forward over the tray, dark coffee splashing onto the wooden tray beside a small patterned cup.",
+      "image_prompt": "Close-up in warm golden late-afternoon light: the older Ethiopian woman's weathered hands tremble as a black clay jebena with a tall thin neck, a round belly, and a narrow side spout tips forward over the tray, dark coffee splashing onto the wooden tray beside a small patterned cup.",
       "motion_prompt": "Steady camera, coffee spills across the wooden tray as her hands tremble gently.",
       "seed": 4108,
       "character_ids": [
@@ -174,7 +174,7 @@
       "reason": "The active choice at the heart of the film: he steps in to carry the ritual forward rather than leaving it to 'later'.",
       "shot_size": "medium close-up",
       "duration_s": 8,
-      "image_prompt": "Medium close-up in warm golden light: a forty-two-year-old Ethiopian man with slight grey at his temples, wearing a white cotton shirt with an embroidered Ethiopian collar, gently places both hands over the older woman's hands to steady and take the black clay jebena.",
+      "image_prompt": "Medium close-up in warm golden light: a forty-two-year-old Ethiopian man with slight grey at his temples, wearing a white cotton shirt with an embroidered Ethiopian collar, gently places both hands over the older woman's hands to steady and take a black clay jebena with a tall thin neck, a round belly, and a narrow side spout.",
       "motion_prompt": "Slow push-in, his hands close gently around the clay pot, warm golden light.",
       "seed": 4109,
       "character_ids": [
@@ -189,19 +189,19 @@
     },
     {
       "id": "s10",
-      "reason": "Completes the circle: he becomes the host of the ritual for his own daughter, turning quiet guilt into present warmth.",
+      "reason": "Completes the circle: he hosts the ritual himself and calls his teenage son to sit with him. The son is not served coffee.",
       "shot_size": "medium",
       "duration_s": 7,
-      "image_prompt": "Medium shot centered in warm golden light: the forty-two-year-old Ethiopian man in the white embroidered shirt kneels beside the low wooden table pouring steaming coffee from the black clay jebena into a cup on the tray, while his twelve-year-old Ethiopian daughter in a mustard-yellow dress sits across from him smiling, steam rising between them.",
-      "motion_prompt": "Slow gentle pull-back, steam curls upward between father and daughter as the golden light softens.",
+      "image_prompt": "Medium shot centered in warm golden light: a forty-two-year-old Ethiopian man with grey at his temples, in a white embroidered shirt, kneels beside the low wooden table and pours steaming coffee from the side spout of a black clay jebena with a tall thin neck, a round belly, and a narrow side spout into his own cup only. Across from him sits his seventeen-year-old son, a tall young man with a faint moustache and a mustard-yellow shirt, hands empty on his knees, no cup in front of him, not a child, not drinking. Steam rises from the father's cup.",
+      "motion_prompt": "Slow gentle pull-back, steam curls upward between father and son as the golden light softens.",
       "seed": 4110,
       "character_ids": [
         "man",
-        "daughter"
+        "son"
       ],
       "narration": {
-        "text": "Now I pour. When my daughter runs past, I call her back. 'Come. Sit. It's ready.'",
-        "subtitle_en": "Now I pour. When my daughter runs past, I call her back. 'Come. Sit. It's ready.'"
+        "text": "Now I pour. When my son runs past, I call him back. 'Come. Sit with me.'",
+        "subtitle_en": "Now I pour. When my son runs past, I call him back. 'Come. Sit with me.'"
       },
       "fallback": "ken_burns"
     }
