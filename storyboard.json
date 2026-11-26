@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "title": "Buna",
+    "language": "English",
+    "audience": "Friends and family who work long hours, watching on their phones in vertical video.",
+    "intent": "A quiet ache of recognition in the middle, then warmth, and the urge to sit down with someone you love today\u2014because 'later' is never the place you left.",
+    "style_block": "Soft painterly cinematic film still, shallow depth of field, subtle 35mm film grain, rich earthy palette of terracotta, deep brown and forest green, natural directional window light, wisps of steam and incense smoke. Recurring props, always the same: low wooden table with a tray, small white cups with a green pattern, a black clay Ethiopian coffee pot (jebena) with a long neck and round base, a small clay incense burner with thin smoke, woven grass mats and fresh green grass on the floor. No text, no logos.",
+    "target_duration_s": 70,
+    "aspect_ratios": [
+      "9:16",
+      "16:9"
+    ]
+  },
+  "characters": [
+    {
+      "id": "boy",
+      "description": "Ethiopian boy of fourteen with short curly black hair, warm brown skin, wearing a mustard-yellow cotton shirt and dark green trousers.",
+      "reference_image": ""
+    },
+    {
+      "id": "man",
+      "description": "Ethiopian male with short curly black hair, defined jaw, straight nose, warm brown skin.",
+      "reference_image": ""
+    },
+    {
+      "id": "mother_hands",
+      "description": "Only her hands are shown: an older Ethiopian woman's weathered brown hands with thin silver rings on several fingers and a white cotton sleeve. Her face is never shown.",
+      "reference_image": ""
+    },
+    {
+      "id": "daughter",
+      "description": "Ethiopian girl of twelve with soft curly black hair and a mustard-yellow dress.",
+      "reference_image": ""
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "reason": "Establishes the room, the props, and the sensory ritual before any person enters, anchoring the home the story keeps returning to.",
+      "shot_size": "wide",
+      "duration_s": 5,
+      "image_prompt": "Wide low-angle shot centered on an empty living room in warm golden morning window light: a low wooden table with a tray, two small patterned white cups, a black clay Ethiopian coffee pot (jebena), thin incense smoke rising from a small clay burner, and fresh green grass scattered on woven mats. No people.",
+      "motion_prompt": "Slow gentle push-in, thin incense smoke drifts upward in the morning sunbeams.",
+      "seed": 4101,
+      "character_ids": [],
+      "narration": {
+        "text": "In our house, coffee was how my mother asked you to stay.",
+        "subtitle_en": "In our house, coffee was how my mother asked you to stay."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s02",
+      "reason": "Introduces Abol (the first cup) and the core visual motif: her hands pouring while he, at fourteen, sits with the cup.",
+      "shot_size": "close-up",
+      "duration_s": 7,
+      "image_prompt": "Close-up centered on an older Ethiopian woman's hands with silver rings and a white cotton sleeve pouring steaming dark coffee from a black clay jebena into a small patterned cup, while a fourteen-year-old Ethiopian boy's hands rest beside the cup in warm morning window light.",
+      "motion_prompt": "Steady camera, dark coffee streams smoothly into the cup, white steam curls upward.",
+      "seed": 4102,
+      "character_ids": [
+        "boy",
+        "mother_hands"
+      ],
+      "narration": {
+        "text": "Abol, the first cup. At fourteen, she poured, and I sat.",
+        "subtitle_en": "Abol, the first cup. At fourteen, she poured, and I sat."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s03",
+      "reason": "Captures the stillness and warmth of childhood before adult hurry enters, creating emotional contrast for Act 2.",
+      "shot_size": "medium close-up",
+      "duration_s": 6,
+      "image_prompt": "Medium close-up centered on a fourteen-year-old Ethiopian boy in a mustard-yellow shirt and dark green trousers, sitting on a woven grass mat, holding a small patterned cup with both hands, calm content expression, soft steam rising in front of him, warm morning window light.",
+      "motion_prompt": "Gentle push-in, steam drifts slowly past his face, subtle blink.",
+      "seed": 4103,
+      "character_ids": [
+        "boy"
+      ],
+      "narration": {
+        "text": "Back then, a single cup felt like the whole afternoon.",
+        "subtitle_en": "Back then, a single cup felt like the whole afternoon."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s04",
+      "reason": "Begins Tona (the second cup) and the first postponement: the cup is still close, but books and cooler light come between them.",
+      "shot_size": "medium",
+      "duration_s": 8,
+      "image_prompt": "Medium shot centered at low table height in cool afternoon window light: a steaming patterned cup rests in the lower foreground on the wooden tray, while behind it an eighteen-year-old Ethiopian teenager in a crisp white school shirt sits on the grass mat with open textbooks on his lap, head bowed studying without looking at the cup.",
+      "motion_prompt": "Static camera, steam rises slowly from the untouched cup in the foreground.",
+      "seed": 4104,
+      "character_ids": [
+        "man"
+      ],
+      "narration": {
+        "text": "Tona, the second cup. At eighteen: 'Not today, Mom. After my exams.'",
+        "subtitle_en": "Tona, the second cup. At eighteen: 'Not today, Mom. After my exams.'"
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s05",
+      "reason": "Shows adulthood pulling him further from the mat: the screen replaces the table, and the coffee ritual blurs into the background.",
+      "shot_size": "medium",
+      "duration_s": 6,
+      "image_prompt": "Medium shot in cool evening light: a twenty-five-year-old Ethiopian man in a grey button-down shirt with a work lanyard sits at a small desk in the foreground, face lit by an open laptop screen, while softly out of focus in the warm background sits the low coffee table and jebena.",
+      "motion_prompt": "Static camera, subtle cool light from the laptop screen flickers on his face while soft smoke drifts in the background.",
+      "seed": 4105,
+      "character_ids": [
+        "man"
+      ],
+      "narration": {
+        "text": "Years passed. The excuses changed shape: a screen, a deadline I couldn't miss.",
+        "subtitle_en": "Years passed. The excuses changed shape: a screen, a deadline I couldn't miss."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s06",
+      "reason": "Visualizes the habit of walking past home: the doorway separates his hurried world from the quiet room where the ritual continues.",
+      "shot_size": "medium",
+      "duration_s": 6,
+      "image_prompt": "Medium shot framed through an interior wooden doorway at cool blue twilight: a thirty-two-year-old Ethiopian man in a dark olive jacket walks past in the foreground looking down at a glowing smartphone, while behind him through the open doorway wisps of incense smoke drift over a cold untouched cup on the low table.",
+      "motion_prompt": "Slow subtle camera drift, incense smoke curls through the doorway as the phone glow reflects faintly.",
+      "seed": 4106,
+      "character_ids": [
+        "man"
+      ],
+      "narration": {
+        "text": "The incense drifted out, and every evening I walked past it.",
+        "subtitle_en": "The incense drifted out, and every evening I walked past it."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s07",
+      "reason": "The emotional low point of Act 2: her quiet patience contrasted against his repeated 'later', showing the ritual still waiting.",
+      "shot_size": "close-up",
+      "duration_s": 7,
+      "image_prompt": "Close-up centered on the older Ethiopian woman's weathered hands with silver rings resting patiently on the neck of the black clay jebena beside an empty patterned cup on the wooden tray, cool blue twilight window light.",
+      "motion_prompt": "Locked-off camera, her hands hold still with a barely perceptible tremor, thin wisp of smoke drifts past.",
+      "seed": 4107,
+      "character_ids": [
+        "mother_hands"
+      ],
+      "narration": {
+        "text": "She kept the jebena warm, waiting, while I kept promising later.",
+        "subtitle_en": "She kept the jebena warm, waiting, while I kept promising later."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s08",
+      "reason": "The inciting wake-up call: Baraka arrives with the realization that time has caught up to her hands, shifting light back to warm gold.",
+      "shot_size": "close-up",
+      "duration_s": 7,
+      "image_prompt": "Close-up in warm golden late-afternoon light: the older Ethiopian woman's weathered hands tremble as the black clay jebena tips forward over the tray, dark coffee splashing onto the wooden tray beside a small patterned cup.",
+      "motion_prompt": "Steady camera, coffee spills across the wooden tray as her hands tremble gently.",
+      "seed": 4108,
+      "character_ids": [
+        "mother_hands"
+      ],
+      "narration": {
+        "text": "Until last week. Baraka, the final cup. I sat down and saw the pot tip.",
+        "subtitle_en": "Until last week. Baraka, the final cup. I sat down and saw the pot tip."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s09",
+      "reason": "The active choice at the heart of the film: he steps in to carry the ritual forward rather than leaving it to 'later'.",
+      "shot_size": "medium close-up",
+      "duration_s": 8,
+      "image_prompt": "Medium close-up in warm golden light: a forty-two-year-old Ethiopian man with slight grey at his temples, wearing a white cotton shirt with an embroidered Ethiopian collar, gently places both hands over the older woman's hands to steady and take the black clay jebena.",
+      "motion_prompt": "Slow push-in, his hands close gently around the clay pot, warm golden light.",
+      "seed": 4109,
+      "character_ids": [
+        "man",
+        "mother_hands"
+      ],
+      "narration": {
+        "text": "Later is never the place you left. So I took the pot from her.",
+        "subtitle_en": "Later is never the place you left. So I took the pot from her."
+      },
+      "fallback": "ken_burns"
+    },
+    {
+      "id": "s10",
+      "reason": "Completes the circle: he becomes the host of the ritual for his own daughter, turning quiet guilt into present warmth.",
+      "shot_size": "medium",
+      "duration_s": 7,
+      "image_prompt": "Medium shot centered in warm golden light: the forty-two-year-old Ethiopian man in the white embroidered shirt kneels beside the low wooden table pouring steaming coffee from the black clay jebena into a cup on the tray, while his twelve-year-old Ethiopian daughter in a mustard-yellow dress sits across from him smiling, steam rising between them.",
+      "motion_prompt": "Slow gentle pull-back, steam curls upward between father and daughter as the golden light softens.",
+      "seed": 4110,
+      "character_ids": [
+        "man",
+        "daughter"
+      ],
+      "narration": {
+        "text": "Now I pour. When my daughter runs past, I call her back. 'Come. Sit. It's ready.'",
+        "subtitle_en": "Now I pour. When my daughter runs past, I call her back. 'Come. Sit. It's ready.'"
+      },
+      "fallback": "ken_burns"
+    }
+  ],
+  "music_cues": [
+    {
+      "id": "m01",
+      "from_shot": "s01",
+      "to_shot": "s03",
+      "caption": "Slow nostalgic instrumental, soft strings and a plucked krar, warm and gentle, tizita-inspired, quiet underscore with no strong lead melody",
+      "bpm": 64,
+      "key": "D minor",
+      "instrumental": true,
+      "seed": 5101
+    },
+    {
+      "id": "m02",
+      "from_shot": "s04",
+      "to_shot": "s07",
+      "caption": "Sparse and slightly restless, the opening theme fragmented, soft pulse, muted strings and a single plucked krar, cooler and more distant, quiet under the voice",
+      "bpm": 68,
+      "key": "D minor",
+      "instrumental": true,
+      "seed": 5102
+    },
+    {
+      "id": "m03",
+      "from_shot": "s08",
+      "to_shot": "s10",
+      "caption": "The opening theme returns warmer and fuller, soft strings and krar, a gentle hopeful resolution rising slowly, then fading out",
+      "bpm": 64,
+      "key": "D minor",
+      "instrumental": true,
+      "seed": 5103
+    }
+  ],
+  "end_card": {
+    "text": "Made with AI",
+    "duration_s": 3
+  }
+}

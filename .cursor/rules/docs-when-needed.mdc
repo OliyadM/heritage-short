@@ -1,0 +1,8 @@
+---
+description: Update heritage-short notes only when a recorded fact changed
+alwaysApply: true
+---
+
+Before ending a task in this project, ask which recorded fact changed.
+
+Update only the file that holds that fact: `DECISIONS.md` for a decision, `EXPERIMENTS.md` for a measured try, `FAILURES.md` for a blocker, `COSTS.md` for a measured cost or limit. Leave the others alone. Do not edit a note only to keep it active.
